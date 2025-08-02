@@ -1,24 +1,33 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react';
+import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import Navbar from './components/Navbar/Navbar';
+import Shop from './pages/Shop.jsx';
+import Shopcatagory from './pages/Shopcategory.jsx'
+import Product from './pages/Product.jsx'
+import Cart from './pages/Cart.jsx'
+import Loginsignup from './pages/Loginsignup.jsx'
+import Footer from './components/Footer/Footer.jsx';
+import banner_mens from './components/Assets/banner_mens.png'
+import  banner_women from './components/Assets/banner_women.png'
+import banner_kids from './components/Assets/banner_kids.png'
+
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <Router>
+      <Navbar/>
+      <Routes>
+        <Route path="/" element={<Shop/>} />
+        <Route path="/men" element={<Shopcatagory banner={banner_mens} catagory="men"/>} />
+        <Route path="/women" element={<Shopcatagory banner={banner_women} catagory="Women"/>} />
+        <Route path="/kids" element={<Shopcatagory banner={banner_kids} catagory="Kids" />} />
+         <Route path="/Product" element={<Product/>} />
+          <Route path=":Productid" element={<Product/>} />
+           <Route path="/Cart" element={<Cart/>} />
+            <Route path="/Login" element={<Loginsignup/>} />
+      </Routes>
+      <Footer/>
+    </Router>
   );
 }
 

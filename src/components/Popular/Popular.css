@@ -1,0 +1,46 @@
+.popular {
+  padding: 20px;
+  max-width: 100%;
+}
+
+.popular h1 {
+  text-align: center;
+  margin-bottom: 10px;
+  background-color: transparent;
+  color: rgb(58, 57, 57);
+}
+
+
+.popular-item {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.popular-item > * {
+  flex: 1 1 calc(25% - 20px); 
+  box-sizing: border-box;
+  max-width: calc(25% - 20px);
+}
+
+@media (max-width: 992px) {
+  .popular-item > * {
+    flex: 1 1 calc(33.33% - 20px);
+    max-width: calc(33.33% - 20px);
+  }
+}
+
+@media (max-width: 768px) {
+  .popular-item > * {
+    flex: 1 1 calc(50% - 20px);
+    max-width: calc(50% - 20px);
+  }
+}
+
+@media (max-width: 480px) {
+  .popular-item > * {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}
