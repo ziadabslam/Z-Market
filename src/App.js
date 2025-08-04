@@ -18,11 +18,11 @@ function App() {
       <Navbar/>
       <Routes>
         <Route path="/" element={<Shop/>} />
-        <Route path="/men" element={<Shopcatagory banner={banner_mens} catagory="men"/>} />
-        <Route path="/women" element={<Shopcatagory banner={banner_women} catagory="Women"/>} />
-        <Route path="/kids" element={<Shopcatagory banner={banner_kids} catagory="Kids" />} />
+        <Route path="/men" element={<Shopcatagory banner={banner_mens} category="men"/>} />
+        <Route path="/women" element={<Shopcatagory banner={banner_women} category="women"/>} />
+        <Route path="/kids" element={<Shopcatagory banner={banner_kids} category="kid" />} />
          <Route path="/Product" element={<Product/>} />
-          <Route path=":Productid" element={<Product/>} />
+          <Route path="/product/:productId" element={<Product/>} />
            <Route path="/Cart" element={<Cart/>} />
             <Route path="/Login" element={<Loginsignup/>} />
       </Routes>

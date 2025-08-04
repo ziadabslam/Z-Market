@@ -4,6 +4,7 @@ import Popular from '../components/Popular/Popular'
 import Newcollection from '../components/Newcollection/Newcollection'
 import Newsletter from '../components/Newsletter/Newsletter'
 import Footer from '../components/Footer/Footer'
+import Offer from '../components/Offer/Offer'
 
 export default function Shop(props) {
     
@@ -12,6 +13,7 @@ export default function Shop(props) {
         <>
         <Hero/>
         <Popular/>
+        <Offer/>
         <Newcollection/>
          <Newsletter/>
          
